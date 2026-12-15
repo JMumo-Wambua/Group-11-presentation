@@ -6,78 +6,100 @@
     <title>Car Rental App</title>
     <link rel="stylesheet" href="./style.css" />
     <script src="./scripts.js" defer></script>
-
   </head>
   <body>
     <header>CAR RENTAL APP</header>
-    <p>vehicals available<p id="vehicalsCount"></p>
-    <div>
-      <input type="number" placeholder="seat count" minimum seats />
-      <label for="fuel">Choose the fuel type:</label>
-      <select id="fuel" name="country">
-        <option value="" disabled selected>Select an option</option>
-        <option value="petrol">petrol</option>
-        <option value="disel">disel</option>
-      </select>
+    <div class="filters">
+      <div class="inputs">
+        <input type="number" placeholder="seat count" min="1" />
 
-// list of cars
+        <div>
+          <label for="fuel">Choose the fuel type:</label>
+          <select id="fuel" name="fuel">
+            <option value="" disabled selected>Select an option</option>
+            <option value="petrol">petrol</option>
+            <option value="diesel">diesel</option>
+          </select>
+        </div>
+      </div>
 
+      <p>Cars available: <span id="vehicalsCount"></span></p>
+    </div>
 
-<div class="group-container">
-
-    <div>
+    <div class="group-container">
+      <div class="car" id="1">
         <h2>Toyota Axio</h2>
-        <img src="./Images/Toyota Axio.jpeg" alt="Image of a Toyota Axio">
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus suscipit non debitis iure molestiae aperiam esse eos repudiandae exercitationem cumque ullam quis delectus tempore voluptates voluptas, sint dolore. Eaque, veritatis.</p>
-       <button>RENT</button>
-     </div>
+        <img src="./Images/Toyota Axio.jpeg" alt="Image of a Toyota Axio" />
+        <p>Seats 5</p>
+        <p>daily rate: 3500</p>
+        <p>fuel: petrol</p>
+        <button class="buttons">RENT</button>
+        <button class="buttons">RETURN</button>
+      </div>
 
-    </div>
-    <h2>Toyota Landcruiser</h2>
-    <img src="./Images/Toyota Landcruiser.jpeg" alt="Image of a Toyota Landcruiser">
-    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem officiis minus rerum dolores? Eveniet molestiae, id, molestias necessitatibus eaque, nostrum qui consequuntur recusandae itaque odio quasi iste saepe sed possimus!</p>
-    <button>RENT</button>
-    <div>
+      <div class="car" id="2">
+        <h2>Toyota Landcruiser</h2>
+        <img
+          src="./Images/Toyota Landcruiser.jpeg"
+          alt="Image of a Toyota Landcruiser"
+        />
+        <p>Seats 7</p>
+        <p>daily rate: 15000</p>
+        <p>fuel: diesel</p>
+        <button class="buttons">RENT</button>
+        <button class="buttons">RETURN</button>
+      </div>
 
-    </div>
-    <h2>Nissan Note</h2>
-    <img src="./Images/Nissan Note.jpeg" alt="Image of a Nissan Note">
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam illo aliquam inventore eius voluptatum odit sunt ipsam eveniet quaerat dolore repellendus sint suscipit quo, incidunt nihil dolores impedit commodi nemo.</p>
-    <button>RENT</button>
-    <div>
+      <div class="car" id="3">
+        <h2>Nissan Note</h2>
+        <img src="./Images/Nissan Note.jpeg" alt="Image of a Nissan Note" />
+        <p>Seats 5</p>
+        <p>daily rate: 3000</p>
+        <p>fuel: petrol</p>
+        <button class="buttons">RENT</button>
+        <button class="buttons">RETURN</button>
+      </div>
 
-    <div>
+      <div class="car" id="4">
         <h2>Subaru Forester</h2>
-        <img src="./Images/Subaru Forester.avif" alt="Image of a Subaru Forester">
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum tempora soluta commodi voluptates ipsam architecto dolorem magni, quasi error animi, repellat omnis autem quos quibusdam blanditiis hic quae odit aliquid!</p>
-        <button>RENT</button>
-    <div>
+        <img
+          src="./Images/Subaru Forester.avif"
+          alt="Image of a Subaru Forester"
+        />
+        <p>Seats 5</p>
+        <p>daily rate: 6000</p>
+        <p>fuel: petrol</p>
+        <button class="buttons">RENT</button>
+        <button class="buttons">RETURN</button>
+      </div>
 
-    </div>
+      <div class="car" id="5">
         <h2>Mazda CX-5</h2>
-        <img src="./Images/Mazda Cx5.avif" alt="Image of a Mazda CX-5">
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat placeat voluptatum commodi natus, dolor aliquid perferendis debitis maxime doloremque est assumenda fugiat earum obcaecati repudiandae perspiciatis neque esse laudantium dolorum.</p>
-        <button>RENT</button>
-    <div>
+        <img src="./Images/Mazda Cx5.avif" alt="Image of a Mazda CX-5" />
+        <p>Seats 5</p>
+        <p>daily rate: 6500</p>
+        <p>fuel: diesel</p>
+        <button class="buttons">RENT</button>
+        <button class="buttons">RETURN</button>
+      </div>
 
-    <div>
+      <div class="car" id="6">
         <h2>Toyota Hiace</h2>
-        <img src="./Images/Toyota Hiace.jpeg" alt="Image of a Toyota Hiace">
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat placeat voluptatum commodi natus, dolor aliquid perferendis debitis maxime doloremque est assumenda fugiat earum obcaecati repudiandae perspiciatis neque esse laudantium dolorum.</p>
-        <button>RENT</button>
+        <img src="./Images/Toyota Hiace.jpeg" alt="Image of a Toyota Hiace" />
+        <p>Seats 7</p>
+        <p>daily rate: 9000</p>
+        <p>fuel: diesel</p>
+        <button class="buttons">RENT</button>
+        <button class="buttons">RETURN</button>
+      </div>
     </div>
 
-<div>
-
-    </div>
-    <section id="Return car"></section>
-        <h2>Return section</h2>
-        <input type="text" placeholder="Enter car Type" >
-        <button>RETURN</button>
-
-
-
-
-</body>
+    <p id="message"></p>
+    <form id="rentForm" class="hidden">
+      <h2 id="rentTitle"></h2>
+      <label for="days">Number of days:</label>
+      <input type="number" id="days" min="1" />
+      <button type="submit">Confirm rental</button>
+    </form>
+  </body>
 </html>
-

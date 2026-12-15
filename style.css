@@ -1,0 +1,41 @@
+header{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid black;
+  padding: 10px;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+ .group-container {
+    display: flex
+
+}
+
+.car{
+width:  30%;
+}
+
+img{
+    width: 65%;
+    flex: 1;
+    min-width: 0;
+    height: 250px;
+    object-fit: contain;
+}
+.hidden {
+  display: none;
+}
+
+.car img.rented {
+  filter: blur(6px);
+}
