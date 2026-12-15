@@ -7,4 +7,12 @@ const cars = [
   { id: 6, make: "Toyota", model: "Hiace", dailyRate: 9000, seats: 14, fuel: "Diesel", available: false },
 ];
 
+let vehicalsCount = cars.length
+const countDisplay = document.getElementById("vehicalsCount");
+countDisplay.textContent =vehicalsCount;
 
+function totalCost(dailyRate, days){
+let totalprice = dailyRate*days
+return totalprice
+}
+console.log (totalCost(cars[0].dailyRate, 7 ))
