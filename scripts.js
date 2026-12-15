@@ -26,11 +26,6 @@ const daysInput = document.getElementById("days");
 
 let rentingCar = null; // the car object currently being rented
 
-// calculates the Total cost for each car
-function totalCost(dailyRate, days) {
-  return dailyRate * days;
-}
-
 // Looks through the array and returns the car with this id
 function findCarById(id) {
   for (const car of cars) {
@@ -83,15 +78,18 @@ function handleRentSubmit(event) {
     message.textContent = "Enter a whole number of days (1 or more).";
     return;
   }
-
+  
   rentingCar.available = false;
-  message.textContent =
-    rentingCar.make + " " + rentingCar.model + " rented for " + days +
-    " day(s). Total: KES " + totalCost(rentingCar.dailyRate, days);
+  message.textContent = rentingCar.make + " " + rentingCar.model + " rented for " + days +" day(s). Total: KES " + totalCost(rentingCar.dailyRate, days);
 
   rentForm.reset();
   rentForm.classList.add("hidden");
   render();
+}
+
+// calculates the Total cost for each car
+function totalCost(dailyRate, days) {
+  return dailyRate * days;
 }
 
 // Builds the card for one car
@@ -148,3 +146,5 @@ function render() {
 rentForm.addEventListener("submit", handleRentSubmit);
 
 render();
+
+
